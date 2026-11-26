@@ -1,0 +1,44 @@
+<!DOCYTPE>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Exercice 2</title>
+    </head>
+    <style>
+        .Compteur{
+            text-align: center ;
+        }
+        button{
+            padding: 10px;
+            margin-right: 10px;
+            border-radius: 5px;
+            border :none;
+            background-color:brown;
+            color: white;
+            font-size: medium;
+        }
+    </style>
+    <body>
+        <button class="Back" onclick="window.location.href='index.html'">Back</button>
+        <div class="Compteur">
+            <h1>Compteur de clics</h1>
+            <h2 id="Nbr">0</h2>
+            <button onclick="Augmenter()">Augmenter</button>
+            <button onclick="Diminuer()">Diminuer</button>
+        </div>
+        <script>
+            const Nbr = document.getElementById("Nbr"); 
+            function Augmenter()
+            {
+                Nbr.textContent = Number(Nbr.textContent) + 1 ;
+                return ;
+            }
+            function Diminuer()
+            {
+                Nbr.textContent = Number(Nbr.textContent) - 1 ;
+                return ;
+            }
+        </script>
+    </body>
+</html>
